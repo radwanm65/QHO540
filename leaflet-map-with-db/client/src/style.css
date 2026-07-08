@@ -1,0 +1,65 @@
+body {
+  font-family: Arial;
+}
+
+#map {
+  height: 600px;
+
+  width: 100%;
+}
+/* Modern Button Style */
+
+.btn {
+  display: inline-block;
+
+  padding: 12px 28px;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  color: white;
+
+  background: linear-gradient(135deg, #0077b6, #00b4d8);
+
+  border: none;
+
+  border-radius: 30px;
+
+  cursor: pointer;
+
+  text-decoration: none;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+/* Hover effect */
+
+.btn:hover {
+  background: linear-gradient(135deg, #005f8a, #0096c7);
+
+  transform: translateY(-3px);
+
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+
+/* Click effect */
+
+.btn:active {
+  transform: translateY(1px);
+
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Keyboard accessibility */
+
+.btn:focus {
+  outline: 3px solid rgba(0, 180, 216, 0.4);
+
+  outline-offset: 3px;
+}
