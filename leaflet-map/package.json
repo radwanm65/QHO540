@@ -1,0 +1,11 @@
+{
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc && vite build"
+    },
+    "dependencies": {
+        "@types/leaflet": "^1.9.21",
+        "leaflet": "^1.9.4",
+        "vite": "^8.1.3"
+    }
+}
