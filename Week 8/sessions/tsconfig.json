@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "nodenext",
+    "moduleResolution" : "nodenext",
+    "rootDir": "src",
+    "outDir": "dist",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true
+  },
+  "paths": {
+    "*": ["types/*"]
+},
+"files": [
+    "types/express-session.d.ts"
+  ],
+
+  "include": [
+    "src"
+  ]
+}

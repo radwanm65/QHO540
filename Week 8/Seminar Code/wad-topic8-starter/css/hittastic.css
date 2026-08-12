@@ -1,0 +1,402 @@
+body,
+input[type="button"] {
+  font-family: "Lucida Sans", Helvetica, Arial, sans-serif;
+  background-color: #e0e0ff;
+  color: black;
+}
+table {
+  border-collapse: collapse;
+}
+tr,
+td,
+th {
+  border: 1px solid black;
+}
+#msg {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  color: #c00000;
+  font-weight: bold;
+  width: max-content;
+}
+a {
+  text-decoration: none;
+}
+
+#imgHolder {
+  text-align: center;
+}
+
+#imgHolder > img {
+  border: 1px solid black;
+}
+.login-container {
+  width: 360px;
+  margin: 80px auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.login-container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #1f2937;
+  font-size: 28px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.form-group input {
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  font-size: 15px;
+  outline: none;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+  box-sizing: border-box;
+}
+
+.form-group input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.login-button,
+.logout-button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    transform 0.1s;
+}
+
+.login-button {
+  background: #2563eb;
+  color: white;
+}
+
+.login-button:hover {
+  background: #1d4ed8;
+}
+
+.login-button:active,
+.logout-button:active {
+  transform: scale(0.98);
+}
+
+.logout-button {
+  background: #dc2626;
+  color: white;
+  margin-top: 10px;
+}
+
+.logout-button:hover {
+  background: #b91c1c;
+}
+
+.logged-in {
+  text-align: center;
+}
+
+.logged-in p {
+  margin-bottom: 20px;
+  padding: 12px;
+  background: #ecfdf5;
+  border-radius: 7px;
+  color: #047857;
+  font-weight: 600;
+}
+
+.login-message {
+  margin-top: 18px;
+  text-align: center;
+  color: #374151;
+  font-size: 14px;
+}
+
+@media (max-width: 480px) {
+  .login-container {
+    width: calc(100% - 40px);
+    margin: 40px auto;
+    padding: 25px;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+
+.song-manager {
+  width: min(1100px, 92%);
+  margin: 40px auto;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+}
+
+.song-header {
+  padding: 40px;
+  text-align: center;
+  background: linear-gradient(135deg, #312e81, #2563eb);
+  color: white;
+  border-radius: 16px;
+  margin-bottom: 30px;
+}
+
+.song-header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+.song-header p {
+  margin-top: 10px;
+  font-size: 1.1rem;
+}
+
+.search-section,
+.add-section,
+.results-section {
+  background: white;
+  padding: 30px;
+  margin-bottom: 25px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+  color: #1e3a8a;
+}
+
+.search-inputs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition:
+    border 0.2s,
+    box-shadow 0.2s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition:
+    transform 0.15s,
+    opacity 0.15s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.search-button {
+  background: #2563eb;
+  color: white;
+}
+
+.search-button:hover {
+  background: #1d4ed8;
+}
+
+.add-song-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+}
+
+.add-button {
+  margin-top: 20px;
+  background: #059669;
+  color: white;
+}
+
+.add-button:hover {
+  background: #047857;
+}
+
+.message {
+  padding: 15px 20px;
+  margin-bottom: 25px;
+  background: #dbeafe;
+  color: #1e40af;
+  border-left: 5px solid #2563eb;
+  border-radius: 8px;
+}
+
+.loading {
+  text-align: center;
+  padding: 20px;
+  font-weight: bold;
+}
+
+.empty-results {
+  color: #64748b;
+  text-align: center;
+  padding: 30px;
+}
+
+.song-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.song-card {
+  position: relative;
+  padding: 25px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: #f8fafc;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.song-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.song-number {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+.song-card h3 {
+  margin: 0 30px 8px 0;
+  color: #1e293b;
+}
+
+.artist {
+  margin-top: 0;
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.song-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 20px 0;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.card-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.buy-button {
+  flex: 1;
+  background: #059669;
+  color: white;
+}
+
+.buy-button:hover {
+  background: #047857;
+}
+
+.delete-button {
+  flex: 1;
+  background: #dc2626;
+  color: white;
+}
+
+.delete-button:hover {
+  background: #b91c1c;
+}
+
+@media (max-width: 800px) {
+  .search-inputs {
+    grid-template-columns: 1fr;
+  }
+
+  .add-song-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .song-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .add-song-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .button-group,
+  .card-buttons {
+    flex-direction: column;
+  }
+}
