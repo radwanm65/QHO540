@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "better-sqlite3": "^12.11.1",
+    "better-sqlite3-session-store": "^0.1.0",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "express-session-better-sqlite3": "^1.2.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "vite-express": "^0.22.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/express": "^5.0.6",
+    "@types/express-session": "^1.19.0",
+    "@vitejs/plugin-react": "^6.0.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.0"
+  },
+  "scripts": {
+    "dev": "tsc && tsx server.ts"
+  }
+}
